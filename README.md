@@ -13,7 +13,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI%2FML+Builder;Hackathon+Enthusiast;Always+Trying+To+Learn+New+Things;I+Did+Nothing+Productive+All+Day"
+    src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+Gigg's;I+am+Jack's+Complete+Lack+Of+Suprises;Hackathon+Enthusiast;Just+Trying+To+Do+Some+Shitty-Things;I+Did+Nothing+Productive+All+Day"
     alt="Typing SVG"
   />
 </p>
