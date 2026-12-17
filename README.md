@@ -112,7 +112,7 @@ availability: "Open to interesting ideas and collaborations."
 {
   "tech_stack": {
     "languages": ["Java", "Python", "JavaScript", "TypeScript", "PHP", "Dart"],
-    "frontend": ["React", "Vite", "Tailwind CSS", "Zustand", "Framer Motion", "Shadcn UI"],
+    "frontend": ["React", "Vite", "Tailwind CSS","Framer Motion", "Shadcn UI"],
     "backend": ["Node.js", "Express.js", "FastAPI", "Flask", "Spring Boot", "REST APIs", "JWT"],
     "databases": ["MySQL", "MongoDB", "PostgreSQL", "Redis", "Firebase", "Supabase"],
     "cloud_devops_tools": ["Vercel", "Netlify", "CI/CD", "Git", "GitHub", "npm", "VS Code", "Postman"],
