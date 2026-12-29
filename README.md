@@ -1,8 +1,8 @@
 
 <p align="center">
- <img src="https://i.ibb.co/Myrg49yK/6a50b5eeb3d8e99ab36c2639342cd3ed.jpg" 
-     style="border-radius: 50px;" 
-     width="800" 
+<img src="https://i.ibb.co/Myrg49yK/6a50b5eeb3d8e99ab36c2639342cd3ed.jpg"
+     width="700"
+     height="300"  
      alt="Git's Nigga" />
 </p>
 <h1 align="center">
