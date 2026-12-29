@@ -1,7 +1,9 @@
 
 <p align="center">
-  <img src="https://i.ibb.co/7Ntw4hpv/dp2kuk914o9y-gif-1731-560.gif"
-     width ="800"/>
+ <img src="https://i.ibb.co/Myrg49yK/6a50b5eeb3d8e99ab36c2639342cd3ed.jpg" 
+     style="border-radius: 50px;" 
+     width="800" 
+     alt="Git's Nigga" />
 </p>
 <h1 align="center">
   <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/fa83eeb9-f4e2-4d85-93f0-688af11babf8"
